@@ -85,3 +85,8 @@ This template comes with [Tailwind CSS](https://tailwindcss.com/) already config
 ---
 
 Built with ❤️ using React Router.
+
+# need to install
+
+npm install -D tw-animate-css
+npm install clsx tailwind-merge pdfjs-dist zustand
